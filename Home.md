@@ -1,0 +1,1 @@
+Welcome to the NO-WORRIEZ-INTERNATIONAL-CORP. wiki!
