@@ -14,7 +14,7 @@ Outdoor propane tanks are exposed to moisture, changing temperatures and other e
 
 **3. Improper Valve Operation**
 
-A valve that is difficult to turn, sticks or does not close properly should never be ignored. Forcing the valve could cause damage. Users should also avoid modifying or replacing propane components without guidance. Following manufacturer recommendations and practising _**[BBQ Propane Tank Safety](https://www.instagram.com/noworriezoutdoor/) **_can help reduce unnecessary wear and operating problems.
+A valve that is difficult to turn, sticks or does not close properly should never be ignored. Forcing the valve could cause damage. Users should also avoid modifying or replacing propane components without guidance. Following manufacturer recommendations and practising _**[BBQ Propane Tank Safety](https://www.instagram.com/noworriezoutdoor/)**_can help reduce unnecessary wear and operating problems.
 
 **4. Overpressure Concerns**
 
