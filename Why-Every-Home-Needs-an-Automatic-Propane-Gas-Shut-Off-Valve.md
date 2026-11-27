@@ -10,7 +10,7 @@ Did you know that gas leaks are responsible for residential fires in the United 
 
 Most people have never experienced a gas leak firsthand, but those who have will tell you: it’s terrifying. The odor, the panic, and the rush to find help all happen in seconds. An unaddressed gas leak can lead to explosions, fires, and even carbon monoxide poisoning.
 
-Here’s where an **[Automatic Gas Leak Shut Off Valve](https://www.noworrieztimer.com/) **becomes a quiet hero. This small device reacts far faster than any human can. The moment it detects abnormal gas flow or pressure, it shuts off the supply, stopping disaster in its tracks. Don't wait until a gas leak becomes a serious hazard. _**[Contact](https://www.noworrieztimer.com/pages/contact-us)**_ our team to explore reliable automatic gas shut off valve 
+Here’s where an **[Automatic Gas Leak Shut Off Valve](https://www.noworrieztimer.com/)** becomes a quiet hero. This small device reacts far faster than any human can. The moment it detects abnormal gas flow or pressure, it shuts off the supply, stopping disaster in its tracks. Don't wait until a gas leak becomes a serious hazard. _**[Contact](https://www.noworrieztimer.com/pages/contact-us)**_ our team to explore reliable automatic gas shut off valve 
 options.
 
 **How Do Automatic Shut Off Valves Work?**
